@@ -39,4 +39,4 @@ Fiverr search listings, Discord server discovery, and the SpigotMC wiki were att
 
 ## Publish
 
-This repository is private. To make a public portfolio URL, publish it with a static host such as GitHub Pages after deciding whether the repository should be public, or deploy the files to a host that supports private-source deployments.
+The public portfolio is published with GitHub Pages at <https://marvelade13.github.io/marvins-minecraft-portfolio/>. The workflow in `.github/workflows/pages.yml` deploys the repository root whenever changes are pushed to `main`; it can also be started manually from the Actions tab.
