@@ -1,7 +1,7 @@
 window.MARVINS_CONFIG = {
   githubUrl: "https://github.com/Marvelade13",
   fiverrUrl: "",
-  discordUsername: "",
+  discordUsername: "Marvins13",
   discordInvite: "",
-  contactEmail: ""
+  contactEmail: "marvellousadebanjo1@gmail.com"
 };

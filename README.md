@@ -21,6 +21,18 @@ Then visit `http://localhost:8000`.
 
 The inquiry form does not send data to a server. It generates a brief in the visitor's browser and copies it to their clipboard; when an email is configured, it also offers an email draft. No visitor data is collected.
 
+## Current configuration
+
+- GitHub: <https://github.com/Marvelade13>
+- Discord: `Marvins13`
+- Email: `marvellousadebanjo1@gmail.com`
+- Fiverr: not yet configured
+- Discord server invite: not configured
+
+The portfolio intentionally contains clearly labelled demonstration slots because real project materials have not been provided. Replace these with real work before presenting the site as proof of completed projects.
+
+For a domain, a strong personal brand option is `marvins.dev`. Other available choices should be checked through a registrar before purchase. A custom domain can be added later without changing the portfolio structure.
+
 ## Research note
 
 Fiverr search listings, Discord server discovery, and the SpigotMC wiki were attempted during setup, but external DNS resolution was unavailable. The design therefore avoids claims about competitor performance or buyer statistics and uses common portfolio usability patterns without attributing them to specific sellers.
