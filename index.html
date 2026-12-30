@@ -93,12 +93,13 @@
       </div>
       <div class="project-grid" id="project-grid">
         <article class="project-card" data-category="plugin">
-          <button class="project-open" type="button" data-project="plugin-one" aria-label="Open details for custom plugin project placeholder">
-            <span class="project-art project-art-plugin"><span class="art-grid"></span><span class="code-window"><b>›</b> /your-plugin<br><small>add a real demo</small></span><span class="art-chip">PLUGIN / SLOT 01</span></span>
-            <span class="project-meta"><span class="project-type">PLUGIN DEVELOPMENT <i>·</i> SLOT 01</span><span class="project-arrow" aria-hidden="true">↗</span></span>
-            <span class="project-title">Your custom plugin</span>
-            <span class="project-summary">Replace this slot with a real plugin, its feature list, compatible versions, and a demo or repository.</span>
+          <button class="project-open" type="button" data-project="plugin-one" aria-label="Open details for WaypointKit independent demo plugin">
+            <span class="project-art project-art-plugin"><span class="art-grid"></span><span class="code-window"><b>WAYPOINTKIT / PAPER</b><br>&gt; /waypoint set hub<br>&gt; /waypoint tp hub</span><span class="art-chip">SELF-INITIATED DEMO</span></span>
+            <span class="project-meta"><span class="project-type">INDEPENDENT DEMO <i>·</i> PAPER PLUGIN</span><span class="project-arrow" aria-hidden="true">↗</span></span>
+            <span class="project-title">WaypointKit</span>
+            <span class="project-summary">A small Paper plugin for named server waypoints, with permissions, tab completion, and persistent storage.</span>
           </button>
+          <a class="project-source-link" href="https://github.com/Marvelade13/marvins-minecraft-portfolio/tree/main/examples/waypoint-kit" target="_blank" rel="noopener noreferrer">Browse source <span aria-hidden="true">↗</span></a>
         </article>
         <article class="project-card" data-category="build">
           <button class="project-open" type="button" data-project="build-one" aria-label="Open details for Minecraft build project placeholder">
@@ -213,7 +214,8 @@
   <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
     <form method="dialog"><button class="dialog-close" aria-label="Close project details">×</button></form>
     <p class="eyebrow" id="dialog-kicker">PORTFOLIO SLOT</p><h2 id="dialog-title">Project slot</h2><p id="dialog-description"></p>
-    <div class="dialog-details"><div><span class="detail-label">FEATURES TO ADD</span><ul id="dialog-features"></ul></div><div><span class="detail-label">TECH / FORMAT</span><p id="dialog-tech"></p><span class="detail-label">MEDIA / LINKS</span><p id="dialog-media"></p></div></div>
+    <div class="dialog-details"><div><span class="detail-label" id="dialog-features-label">FEATURES TO ADD</span><ul id="dialog-features"></ul></div><div><span class="detail-label">TECH / FORMAT</span><p id="dialog-tech"></p><span class="detail-label">MEDIA / LINKS</span><p id="dialog-media"></p></div></div>
+    <a class="dialog-source-link" id="dialog-source" target="_blank" rel="noopener noreferrer" hidden>Browse project source ↗</a>
     <p class="dialog-warning"><span>NOTE</span> This is an unfilled portfolio slot. Add genuine project details before publishing.</p>
   </dialog>
 </body>

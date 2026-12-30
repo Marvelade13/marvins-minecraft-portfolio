@@ -15,7 +15,7 @@ Then visit `http://localhost:8000`.
 ## Personalize before sharing
 
 1. Edit `site-config.js` and add your real Fiverr URL, Discord username, Discord invite, and contact email. Empty values intentionally render as setup notes instead of fake links.
-2. Replace each clearly marked portfolio slot in `index.html` with real project details and screenshots. Do not present the sample slots as completed work.
+2. Replace each clearly marked portfolio slot in `index.html` with real project details and screenshots. WaypointKit is a self-initiated demonstration, not commissioned work; keep that distinction clear.
 3. Replace the GitHub profile if your preferred public profile differs.
 4. Update the page title, description, and social metadata in `index.html` if your public brand wording changes.
 
@@ -29,7 +29,7 @@ The inquiry form does not send data to a server. It generates a brief in the vis
 - Fiverr: not yet configured
 - Discord server invite: not configured
 
-The portfolio intentionally contains clearly labelled demonstration slots because real project materials have not been provided. Replace these with real work before presenting the site as proof of completed projects.
+The portfolio uses clearly labelled placeholders where real work has not been provided. The WaypointKit plugin is original self-initiated demonstration work, not commissioned client work. Its source and build instructions are in `examples/waypoint-kit`.
 
 For a domain, a strong personal brand option is `marvins.dev`. Other available choices should be checked through a registrar before purchase. A custom domain can be added later without changing the portfolio structure.
 

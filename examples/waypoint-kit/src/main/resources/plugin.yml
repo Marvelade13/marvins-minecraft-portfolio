@@ -1,0 +1,18 @@
+name: WaypointKit
+version: 1.0.0
+main: dev.marvins.waypointkit.WaypointKitPlugin
+api-version: '1.21'
+description: Independent demo plugin for named, persistent server waypoints.
+author: MARVINS
+commands:
+  waypoint:
+    description: Create, list, and visit named server waypoints.
+    usage: /waypoint <set|tp|list|delete> [name]
+    aliases: [wp]
+permissions:
+  waypointkit.use:
+    description: Use the waypoint command and teleport to saved waypoints.
+    default: true
+  waypointkit.manage:
+    description: Create and delete shared waypoints.
+    default: op

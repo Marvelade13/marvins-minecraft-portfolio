@@ -2,11 +2,12 @@ const config = window.MARVINS_CONFIG || {};
 
 const projects = {
   "plugin-one": {
-    title: "Your custom plugin",
-    description: "Replace this slot with a real plugin project. Explain the gameplay or server-operations need, your approach, and what the finished plugin enables.",
-    features: ["Problem the plugin solves", "Commands, permissions, and player-facing features", "Configuration, edge cases, and maintenance notes"],
-    tech: "Add the real platform/API, language, and supported Minecraft versions.",
-    media: "Add a genuine screenshot, short demonstration, repository, or download link."
+    title: "WaypointKit",
+    description: "An independent demonstration plugin: create named shared waypoints, list them, and teleport to them. This is self-initiated sample work, not a commissioned client project.",
+    features: ["/waypoint set <name> saves your current location", "/waypoint tp <name> teleports to a saved point", "/waypoint list and /waypoint delete <name> manage saved points"],
+    tech: "Java 21 · Paper API 1.21.4 · YAML persistence · permission-gated management commands.",
+    media: "Source code and build instructions are available in the project repository. This is not an in-game screenshot or a claim of live-server testing.",
+    source: "https://github.com/Marvelade13/marvins-minecraft-portfolio/tree/main/examples/waypoint-kit"
   },
   "plugin-two": {
     title: "A mechanic of your own",
@@ -84,10 +85,17 @@ document.querySelectorAll(".project-open").forEach((button) => {
   button.addEventListener("click", () => {
     const project = projects[button.dataset.project];
     if (!project) return;
+    document.querySelector("#dialog-kicker").textContent =
+      project.source ? "INDEPENDENT DEMO / PAPER PLUGIN" : "PORTFOLIO SLOT";
+    document.querySelector("#dialog-features-label").textContent =
+      project.source ? "FEATURES" : "FEATURES TO ADD";
     document.querySelector("#dialog-title").textContent = project.title;
     document.querySelector("#dialog-description").textContent = project.description;
     document.querySelector("#dialog-tech").textContent = project.tech;
     document.querySelector("#dialog-media").textContent = project.media;
+    const sourceLink = document.querySelector("#dialog-source");
+    sourceLink.hidden = !project.source;
+    if (project.source) sourceLink.href = project.source;
     const featureList = document.querySelector("#dialog-features");
     featureList.replaceChildren(...project.features.map((feature) => {
       const item = document.createElement("li");
