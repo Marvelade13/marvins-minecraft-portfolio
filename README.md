@@ -1,2 +1,30 @@
-# marvins-minecraft-portfolio
-Professional portfolio for MARVINS Minecraft plugin development, builds, and server setup services.
+# MARVINS
+
+A fast, responsive portfolio for Minecraft plugin development, custom builds, and server setup.
+
+## Run locally
+
+Open `index.html` in a browser, or serve the repository root with any static web server:
+
+```sh
+python3 -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.
+
+## Personalize before sharing
+
+1. Edit `site-config.js` and add your real Fiverr URL, Discord username, Discord invite, and contact email. Empty values intentionally render as setup notes instead of fake links.
+2. Replace each clearly marked portfolio slot in `index.html` with real project details and screenshots. Do not present the sample slots as completed work.
+3. Replace the GitHub profile if your preferred public profile differs.
+4. Update the page title, description, and social metadata in `index.html` if your public brand wording changes.
+
+The inquiry form does not send data to a server. It generates a brief in the visitor's browser and copies it to their clipboard; when an email is configured, it also offers an email draft. No visitor data is collected.
+
+## Research note
+
+Fiverr search listings, Discord server discovery, and the SpigotMC wiki were attempted during setup, but external DNS resolution was unavailable. The design therefore avoids claims about competitor performance or buyer statistics and uses common portfolio usability patterns without attributing them to specific sellers.
+
+## Publish
+
+This repository is private. To make a public portfolio URL, publish it with a static host such as GitHub Pages after deciding whether the repository should be public, or deploy the files to a host that supports private-source deployments.

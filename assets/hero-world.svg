@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 580" role="img" aria-labelledby="title desc">
+  <title id="title">MARVINS illustrated block-world landscape</title>
+  <desc id="desc">An original geometric landscape illustration with forest, stone path, water, and distant hills.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#273c32"/><stop offset=".65" stop-color="#78927b"/><stop offset="1" stop-color="#bac4a8"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#76988b"/><stop offset="1" stop-color="#314e48"/>
+    </linearGradient>
+    <pattern id="grain" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="2" r=".55" fill="#e6eedf" opacity=".11"/><circle cx="7" cy="5" r=".45" fill="#101a14" opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect width="780" height="580" fill="url(#sky)"/>
+  <circle cx="593" cy="105" r="43" fill="#d6d0a3" opacity=".72"/>
+  <path d="M0 276 112 177l84 69 111-128 124 132 101-88 116 104 74-70 58 47v150H0z" fill="#536c5e"/>
+  <path d="m0 326 124-85 88 73 99-102 112 127 102-81 100 92 106-117 49 33v150H0z" fill="#3f5d4c"/>
+  <path d="M0 319 156 282l107 56 139-84 90 47 108-70 101 93 79-23v279H0z" fill="#294634"/>
+  <path d="M0 367 111 342l93 37 99-36 106 70 90-60 100 51 116-38 65 25v189H0z" fill="#344f3a"/>
+  <path d="M0 405h95v34H0zm175-24h84v30h-84zm111 43h92v30h-92zm305-53h92v37h-92zm-55 62h117v33H536zm-348 27h109v30H188z" fill="#597341" opacity=".95"/>
+  <path d="M0 448h150v40H0zm112-19h101v35H112zm488 35h180v35H600zm-89-26h82v33h-82z" fill="#657b46"/>
+  <path d="M326 315 465 316 504 580H250z" fill="#777d65"/>
+  <path d="m345 318 71-1 24 90-113-2z" fill="#97977a"/>
+  <path d="m327 403 115 3 18 67-152-4z" fill="#83886b"/>
+  <path d="m314 474 147 3 23 103H286z" fill="#a2a184"/>
+  <path d="m346 324 70-1 10 36-90-2zM333 415l110 3 7 31-124-2z" fill="#b5ae8b" opacity=".72"/>
+  <path d="M0 430 115 431v37H0zM43 468h114v35H43zm-35 35h110v39H8zm641-63h96v35h-96zm-48 36h139v40H591z" fill="url(#water)"/>
+  <path d="M21 448h79m-22 38h91m500-58h78m-31 43h82" stroke="#a4bc9c" stroke-width="3" opacity=".42"/>
+  <g fill="#23382a">
+    <path d="M90 392h16v-48H90zm-12-34h40v-34H78zm7-33h26v-25H85z"/>
+    <path d="M168 395h18v-62h-18zm-17-44h52v-40h-52zm9-39h32v-30h-32z"/>
+    <path d="M571 385h17v-58h-17zm-15-41h47v-37h-47zm6-35h33v-30h-33z"/>
+    <path d="M657 402h17v-69h-17zm-18-48h51v-39h-51zm7-37h36v-31h-36z"/>
+  </g>
+  <g fill="#547146">
+    <path d="M83 324h31v25H83zm-3 26h43v25H80z"/>
+    <path d="M149 312h43v27h-43zm-8 27h60v30h-60z"/>
+    <path d="M550 306h39v27h-39zm-6 28h58v31h-58z"/>
+    <path d="M635 315h47v28h-47zm-9 28h64v30h-64z"/>
+  </g>
+  <path d="M0 0h780v580H0z" fill="url(#grain)"/>
+  <path d="M0 0h780v580H0z" fill="none" stroke="#e9eee4" stroke-opacity=".12" stroke-width="2"/>
+</svg>
